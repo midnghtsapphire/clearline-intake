@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClearLine demo: accessible voice intake</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#ffffff;color:#111111;margin:0;line-height:1.5}
+  header{background:#e8f1fb;padding:1rem 1.5rem;border-bottom:3px solid #1f3a5f}
+  h1{margin:0;font-size:1.7rem}
+  main{max-width:52rem;margin:0 auto;padding:1rem 1.5rem}
+  #log{border:2px solid #1f3a5f;border-radius:10px;min-height:18rem;padding:1rem;background:#fbfdff}
+  .turn{margin:.5rem 0;padding:.5rem .75rem;border-radius:8px;font-size:1.15rem}
+  .agent{background:#e8f1fb}
+  .caller{background:#fff4d6}
+  .who{font-weight:700}
+  form{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+  input[type=text]{flex:1;min-width:14rem;font-size:1.15rem;padding:.6rem;border:2px solid #1f3a5f;border-radius:8px}
+  button{font-size:1.05rem;padding:.6rem 1rem;border:2px solid #1f3a5f;border-radius:8px;background:#1f3a5f;color:#fff;cursor:pointer}
+  button.secondary{background:#fff;color:#1f3a5f}
+  button:focus,input:focus{outline:4px solid #f2b705;outline-offset:2px}
+  .keys{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+  .note{font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>ClearLine</h1>
+  <p>Accessible voice intake for legal-aid and paralegal offices, built on Twilio ConversationRelay. This page runs the same conversation engine as the phone line.</p>
+</header>
+<main>
+  <p class="note">Use made-up details only. Try saying <em>repeat</em>, <em>slow down</em>, <em>español</em>, or <em>person</em>, or use the keypad buttons.</p>
+  <div id="log" role="log" aria-live="polite" aria-label="Conversation"></div>
+  <form id="f">
+    <label for="say" class="who">You say:</label>
+    <input id="say" type="text" autocomplete="off" aria-describedby="hint">
+    <button type="submit">Send</button>
+    <button type="button" id="mic" class="secondary" aria-pressed="false">Use microphone</button>
+    <button type="button" id="voice" class="secondary" aria-pressed="true">Spoken replies: on</button>
+  </form>
+  <p id="hint" class="note">Type your reply and press Send. The microphone uses your browser's speech recognition where available.</p>
+  <div class="keys" aria-label="Keypad">
+    <button type="button" class="secondary" data-digit="0">Key 0: repeat</button>
+    <button type="button" class="secondary" data-digit="*">Key *: slower</button>
+    <button type="button" class="secondary" data-digit="2">Key 2: español</button>
+    <button type="button" class="secondary" data-digit="9">Key 9: person</button>
+  </div>
+  <p><a href="/staff">Staff intake queue</a></p>
+</main>
+<script>
+  const log = document.getElementById("log");
+  const proto = location.protocol === "https:" ? "wss" : "ws";
+  const ws = new WebSocket(proto + "://" + location.host + "/demo-ws");
+  let speak = true;
+  let lang = "en-US";
+  function add(speaker, text) {
+    const d = document.createElement("div");
+    d.className = "turn " + speaker;
+    const w = document.createElement("span");
+    w.className = "who";
+    w.textContent = speaker === "agent" ? "ClearLine: " : "Caller: ";
+    d.appendChild(w);
+    d.appendChild(document.createTextNode(text));
+    log.appendChild(d);
+    log.scrollTop = log.scrollHeight;
+  }
+  function say(text, l) {
+    if (!speak || !window.speechSynthesis) return;
+    const u = new SpeechSynthesisUtterance(text.replace(/"/g, ""));
+    u.lang = l || lang;
+    u.rate = 0.95;
+    speechSynthesis.speak(u);
+  }
+  ws.onmessage = (e) => {
+    const m = JSON.parse(e.data);
+    if (m.lang) lang = m.lang;
+    add("agent", m.text);
+    say(m.text, m.lang);
+  };
+  function send(obj, label) {
+    if (window.speechSynthesis) speechSynthesis.cancel(); // barge-in: caller speech stops the agent
+    if (label) add("caller", label);
+    ws.send(JSON.stringify(obj));
+  }
+  document.getElementById("f").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const i = document.getElementById("say");
+    const t = i.value.trim();
+    if (!t) return;
+    send({ text: t }, t);
+    i.value = "";
+  });
+  document.querySelectorAll("[data-digit]").forEach((b) => b.addEventListener("click", () => send({ digit: b.dataset.digit }, "[pressed " + b.dataset.digit + "]")));
+  const voiceBtn = document.getElementById("voice");
+  voiceBtn.addEventListener("click", () => {
+    speak = !speak;
+    voiceBtn.setAttribute("aria-pressed", String(speak));
+    voiceBtn.textContent = "Spoken replies: " + (speak ? "on" : "off");
+    if (!speak && window.speechSynthesis) speechSynthesis.cancel();
+  });
+  const mic = document.getElementById("mic");
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { mic.disabled = true; mic.textContent = "Microphone not supported here"; }
+  mic.addEventListener("click", () => {
+    const r = new SR();
+    r.lang = lang;
+    mic.setAttribute("aria-pressed", "true");
+    r.onresult = (ev) => { const t = ev.results[0][0].transcript; send({ text: t }, t); };
+    r.onend = () => mic.setAttribute("aria-pressed", "false");
+    r.start();
+  });
+</script>
+</body>
+</html>
