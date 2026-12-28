@@ -8,3 +8,6 @@
 - Added README, MIT LICENSE, .env.example, and Library sources and hackathon notes.
 
 - Included .env.example, which the .env.* ignore rule had left out.
+
+- Added the Devpost submission draft and demo video script to Library/.
+- Repository made public, with the MIT license detected on the repository page.

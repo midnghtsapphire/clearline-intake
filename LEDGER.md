@@ -24,3 +24,8 @@
 ## 2026-12-28: Include .env.example
 
 - .env.example lists configuration names only, no values. It is now tracked so others can configure the app.
+
+## 2026-12-28: Submission draft and publication
+
+- Submission draft saved as Library/devpost-submission-draft.md. Phone number and demo video are still pending.
+- Repository visibility changed from private to public for the hackathon submission requirement.
