@@ -20,3 +20,7 @@
 ## Superseded — do not use
 
 - None.
+
+## 2026-12-28: Include .env.example
+
+- .env.example lists configuration names only, no values. It is now tracked so others can configure the app.

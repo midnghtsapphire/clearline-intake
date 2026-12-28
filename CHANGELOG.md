@@ -6,3 +6,5 @@
 - Added optional language-model helper (OpenAI, OpenRouter, or any OpenAI-compatible endpoint) with rule-based fallback.
 - Added staff intake queue, browser demo, ConversationRelay call simulator with six scenarios, and 11 automated tests.
 - Added README, MIT LICENSE, .env.example, and Library sources and hackathon notes.
+
+- Included .env.example, which the .env.* ignore rule had left out.
