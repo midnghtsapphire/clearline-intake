@@ -82,3 +82,11 @@
 - How: Shortened each narration section and generated a separate HeyGen clip for each section in Audrey Evans's voice. Checked each clip with speech recognition before editing. Included every complete clip, added silence after each section, and used 0.6-second video and audio crossfades only during silence. Held the final card for 3 seconds after the last word and faded out the audio and video. The simulated caller and ClearLine agent voices are unchanged.
 - Verified: Duration 130.75 seconds. Full decode succeeded. Checked frames and audio at every transition and during the final 10 seconds.
 - Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v2.mp4, Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v2.srt, Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v2.script.md, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 09:02 MT - Demo video v3 with presenter
+
+- What: Added Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v3.mp4 (131.60 seconds, 1920x1080).
+- Why: Audrey Evans asked for the contest videos to have more bang and to put her on camera, using her HeyGen avatar.
+- How: Used one HeyGen avatar video of her digital twin, driven only by her own two narration lines so the avatar does not lip-sync the caller or the ClearLine agent. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the call. Scaled the demo picture to the left so the picture-in-picture frame sits in a side margin. Added a music bed with impact hits at the section changes, and kept the previous call audio, narration and timing. Extended the ending so it holds for 3 seconds after the last word before the fade.
+- Verified: Full decode succeeded. The audio waveform matches the previous version (correlation about 0.97 overall and about 0.98 on the closing lines). Speech recognition of the closing lines recovered "Twilio handles the call. ClearLine handles the intake." The last word ends near 127.4 seconds, the picture stays up until the fade near 130.8 seconds, and the hold is about 3 seconds. Checked intro, call and ending frames.
+- Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v3.mp4, CHANGELOG.md, LEDGER.md.
