@@ -1,0 +1,16 @@
+# Free Render web service. Prepared 2026-12-30; not yet deployed.
+services:
+  - type: web
+    name: clearline-intake
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: LLM_DISABLED
+        value: "1"
+      - key: NODE_VERSION
+        value: "24"

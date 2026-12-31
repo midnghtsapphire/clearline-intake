@@ -1,0 +1,119 @@
+{
+  "reference": "CL-1230-9202",
+  "callSid": "CAsimulated-happy",
+  "language": "en",
+  "callerIdAvailable": true,
+  "name": "Maria Lopez",
+  "nameSpelled": "LOPEZ",
+  "phone": "7195550142",
+  "phoneSource": "spoken-or-keypad",
+  "county": "El Paso",
+  "matter": "housing",
+  "story": "My landlord gave me an eviction notice and I have a court date next Friday.",
+  "deadline": "Court is next Friday",
+  "otherParty": "landlord, Pine Street Apartments",
+  "accommodation": "Please call me in the afternoon",
+  "status": "submitted",
+  "speechPace": "normal",
+  "startedAt": "2026-12-31T04:53:52.835Z",
+  "completedAt": "2026-12-31T04:53:55.078Z",
+  "modelsUsed": [],
+  "transcript": [
+    {
+      "speaker": "agent",
+      "text": "Thanks for calling ClearLine, the intake line. I'm an automated assistant, not a lawyer, and I can't give legal advice. I'll take a few details so a staff member can call you back. You can interrupt me at any time, say \"repeat\", \"slow down\", or \"person\" to reach staff. Para español, diga \"español\". If this is an emergency, hang up and call 9 1 1. Are you safe to talk right now?"
+    },
+    {
+      "speaker": "caller",
+      "text": "Yes, I can talk."
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. What is your full name?"
+    },
+    {
+      "speaker": "caller",
+      "text": "My name is Maria Lopez"
+    },
+    {
+      "speaker": "agent",
+      "text": "I heard Maria Lopez. Is that right? You can say yes, or spell your last name for me."
+    },
+    {
+      "speaker": "caller",
+      "text": "No, it's L O P E Z"
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks. I see you're calling from 7 1 9 5 5 5 0 1 9 9. Is that the best number to call you back?"
+    },
+    {
+      "speaker": "caller",
+      "text": "seven one nine, five five five, zero one four two"
+    },
+    {
+      "speaker": "agent",
+      "text": "I have 7 1 9 5 5 5 0 1 4 2. Is that correct?"
+    },
+    {
+      "speaker": "caller",
+      "text": "Yes that's right"
+    },
+    {
+      "speaker": "agent",
+      "text": "What county in Colorado do you live in?"
+    },
+    {
+      "speaker": "caller",
+      "text": "El Paso County"
+    },
+    {
+      "speaker": "agent",
+      "text": "What kind of help do you need? For example: housing, family, benefits, debt, work, immigration, or clearing a record."
+    },
+    {
+      "speaker": "caller",
+      "text": "Housing"
+    },
+    {
+      "speaker": "agent",
+      "text": "In your own words, tell me briefly what is going on. Take your time."
+    },
+    {
+      "speaker": "caller",
+      "text": "My landlord gave me an eviction notice and I have a court date next Friday."
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there a deadline or court date coming up? If not, just say no."
+    },
+    {
+      "speaker": "caller",
+      "text": "Court is next Friday"
+    },
+    {
+      "speaker": "agent",
+      "text": "Who is on the other side? For example a landlord, an employer, a company, or another person. If you'd rather not say, say skip."
+    },
+    {
+      "speaker": "caller",
+      "text": "My landlord, Pine Street Apartments"
+    },
+    {
+      "speaker": "agent",
+      "text": "Do you need any accommodation for the call back, like a relay service, a specific language, or a certain time of day? If not, say no."
+    },
+    {
+      "speaker": "caller",
+      "text": "Please call me in the afternoon"
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me read that back. Name: Maria Lopez. Phone: 7 1 9 5 5 5 0 1 4 2. County: El Paso. Type of help: housing. Deadline: Court is next Friday. Other party: landlord, Pine Street Apartments. Accommodation: Please call me in the afternoon. Is all of that correct? Say yes to send it to staff, or tell me what to change."
+    },
+    {
+      "speaker": "caller",
+      "text": "Yes"
+    }
+  ]
+}

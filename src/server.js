@@ -224,3 +224,6 @@ demo.on("connection", (ws) => {
 server.listen(PORT, () => {
   console.log(`ClearLine listening on http://localhost:${PORT}  (model: ${modelStatus()})`);
 });
+
+// Added 2026-12-30 for hosted deployment; local npm start is unchanged.
+export default server;
