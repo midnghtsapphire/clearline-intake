@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:02,924
+ClearLine: Thanks for calling ClearLine, the intake line.
+
+2
+00:00:02,924 --> 00:00:07,500
+ClearLine: I'm an automated assistant, not a lawyer, and I can't give legal advice.
+
+3
+00:00:08,083 --> 00:00:10,250
+ClearLine: Are you safe to talk right now?
+
+4
+00:00:10,250 --> 00:00:12,000
+Caller: Yes, I can talk.
+
+5
+00:00:12,584 --> 00:00:15,250
+ClearLine: Thank you. What is your full name?
+
+6
+00:00:15,250 --> 00:00:17,084
+Caller: My name is Maria Lopez
+
+7
+00:00:17,084 --> 00:00:20,000
+Caller: No, it's L O P E Z
+
+8
+00:00:20,708 --> 00:00:24,708
+Caller: seven one nine, five five five, zero one four two
+
+9
+00:00:24,708 --> 00:00:29,792
+ClearLine: I have 7 1 9 5 5 5 0 1 4 2. Is that correct?
+
+10
+00:00:29,792 --> 00:00:31,292
+Caller: Yes that's right
+
+11
+00:00:31,875 --> 00:00:34,541
+ClearLine: Thank you. What is your full name?
+
+12
+00:00:34,541 --> 00:00:36,958
+Caller: The caller interrupts ClearLine.
+
+13
+00:00:36,958 --> 00:00:38,375
+Caller: Dana Whitfield
+
+14
+00:00:38,375 --> 00:00:39,625
+Caller: Repeat
+
+15
+00:00:39,625 --> 00:00:42,375
+Caller: Repeat
+
+16
+00:00:42,375 --> 00:00:43,708
+Caller: Slow down
+
+17
+00:00:43,708 --> 00:00:45,791
+ClearLine: Okay, I'll slow down. I heard Dana Whitfield. Is that right? You can say yes, or spell your last name for me.
+
+18
+00:00:46,375 --> 00:00:47,959
+Caller: El Paso County
+
+19
+00:00:47,959 --> 00:00:49,042
+ClearLine: What kind of help do you need? For example: housing,
+
+20
+00:00:49,042 --> 00:00:50,375
+ClearLine: family, benefits, debt, work, immigration, or clearing a record.
+
+21
+00:00:50,375 --> 00:00:51,625
+Caller: Housing
+
+22
+00:00:51,625 --> 00:00:56,042
+Caller: My landlord gave me an eviction notice and I have a court date next Friday.
+
+23
+00:00:56,042 --> 00:00:58,208
+Caller: Please call me in the afternoon
+
+24
+00:00:58,792 --> 00:01:00,225
+ClearLine: Let me read that back. Name: Maria Lopez. Phone: 7 1 9 5 5 5 0 1 4 2.
+
+25
+00:01:00,225 --> 00:01:01,699
+ClearLine: County: El Paso. Type of help: housing. Deadline: Court is next Friday.
+
+26
+00:01:01,699 --> 00:01:03,651
+ClearLine: Other party: landlord, Pine Street Apartments. Accommodation: Please call me in the afternoon.
+
+27
+00:01:03,651 --> 00:01:05,292
+ClearLine: Is all of that correct? Say yes to send it to staff, or tell me what to change.
+
+28
+00:01:05,292 --> 00:01:06,542
+Caller: Yes
+
+29
+00:01:06,542 --> 00:01:09,792
+ClearLine: Thank you. Your intake is saved. Your reference number is C L , 1 2 3 0 , 9 2 0 2.
+
+30
+00:01:09,792 --> 00:01:11,694
+ClearLine: A staff member will review it and call you back.
+
+31
+00:01:11,694 --> 00:01:13,042
+ClearLine: This is not legal advice. Goodbye.
+
+32
+00:01:14,081 --> 00:01:17,035
+Staff now have the intake, ready for a callback.
+
+33
+00:01:17,959 --> 00:01:19,209
+Caller: Español
+
+34
+00:01:19,209 --> 00:01:19,796
+ClearLine: Gracias por llamar a ClearLine, la línea de admisión.
+
+35
+00:01:19,796 --> 00:01:20,660
+ClearLine: Soy un asistente automatizado, no soy abogado y no puedo dar consejos legales.
+
+36
+00:01:20,660 --> 00:01:21,514
+ClearLine: Tomaré algunos datos para que un miembro del personal le devuelva la llamada.
+
+37
+00:01:21,514 --> 00:01:22,467
+ClearLine: Puede interrumpirme en cualquier momento, decir "repita", "más despacio", o "persona".
+
+38
+00:01:22,467 --> 00:01:23,375
+ClearLine: Si es una emergencia, cuelgue y llame al 9 1 1. ¿Puede hablar con seguridad ahora?
+
+39
+00:01:23,375 --> 00:01:29,042
+ClearLine: Escuché José Ramírez. ¿Es correcto? Puede decir sí, o deletrear su apellido.
+
+40
+00:01:29,625 --> 00:01:31,875
+Caller: No, use a different number
+
+41
+00:01:31,875 --> 00:01:38,208
+Keypad: 7195550188 then #
+
+42
+00:01:38,208 --> 00:01:43,125
+ClearLine: I have 7 1 9 5 5 5 0 1 8 8. Is that correct?
+
+43
+00:01:43,125 --> 00:01:45,958
+Keypad: Pressed 0
+
+44
+00:01:46,542 --> 00:01:48,375
+Caller: No, I'm not safe
+
+45
+00:01:48,375 --> 00:01:51,287
+ClearLine: Your safety comes first. If you are in danger right now, please hang up and call 9
+
+46
+00:01:51,287 --> 00:01:53,880
+ClearLine: 1 1. You can also call or text 9 8 8 for the Suicide and Crisis Lifeline.
+
+47
+00:01:53,880 --> 00:01:56,686
+ClearLine: I won't ask you any more questions. When it's safe, you can call back any time.
+
+48
+00:01:56,686 --> 00:01:57,041
+ClearLine: Take care.
+
+49
+00:01:57,041 --> 00:01:59,125
+Caller: I'd like to talk to a person
+
+50
+00:01:59,125 --> 00:02:01,232
+ClearLine: Of course. I'll mark your intake so a staff member calls you
+
+51
+00:02:01,232 --> 00:02:03,094
+ClearLine: back, and I'll pass along what you've told me so far.
+
+52
+00:02:03,094 --> 00:02:03,375
+ClearLine: Goodbye.
+
+53
+00:02:04,457 --> 00:02:06,121
+Twilio handles the call.
+
+54
+00:02:06,121 --> 00:02:08,088
+ClearLine handles the intake.

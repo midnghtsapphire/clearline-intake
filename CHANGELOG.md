@@ -30,3 +30,7 @@
 ## 2026-12-30
 
 - Added a demo video with narration in Audrey Evans's voice (`Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice.mp4`) and synchronized captions. The original video is unchanged.
+
+## 2026-12-30 — Shortened narration and smooth transitions
+
+- Added Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v2.mp4, with shorter narration, synchronized captions, 0.6-second crossfades, and a held and faded ending. Earlier videos are unchanged.
