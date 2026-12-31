@@ -29,3 +29,16 @@
 
 - Submission draft saved as Library/devpost-submission-draft.md. Phone number and demo video are still pending.
 - Repository visibility changed from private to public for the hackathon submission requirement.
+
+## 2026-12-30: Temporary public demo and Twilio setup instructions
+
+- Source: live checks of https://twilio.devpost.com/, its rules, resources, and FAQ on 2026-12-30. Grade: primary. Deadlines remain January 22, 2027, 1:00 PM MT for the credit request and January 25, 2027, 6:00 PM MT for submission.
+- Vercel project creation returned HTTP 402: the connected account is suspended and requires a payment method. Nothing was paid.
+- Started ClearLine in rule-based mode and exposed it through a free Cloudflare Quick Tunnel: https://fellow-payment-dreams-preventing.trycloudflare.com/ . Verified /health, POST /voice, and a simulated WSS call. The tunnel is temporary and must be replaced before judging.
+- Added render.yaml for Render Free, and server.js plus vercel.json as untested Vercel preparation. src/server.js now exports the existing server; local startup behavior is unchanged.
+- Automated tests: 11 of 11 passed in rule-based mode.
+- No Twilio number was purchased, no credit request was submitted, and no Devpost submission was made.
+
+### Superseded — do not use (2026-12-30)
+
+- Earlier statement that no public WSS host existed is superseded only for the temporary tunnel above. A stable host and a live Twilio phone call are still pending.

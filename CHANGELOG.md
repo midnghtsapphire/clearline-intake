@@ -11,3 +11,8 @@
 
 - Added the Devpost submission draft and demo video script to Library/.
 - Repository made public, with the MIT license detected on the repository page.
+
+## 2026-12-30
+
+- Recorded a temporary public HTTPS/WSS demo and added the Twilio credit request and phone setup instructions.
+- Added free Render configuration and prepared Vercel hosting entry points; neither permanent host has been deployed.

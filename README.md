@@ -102,3 +102,7 @@ Intake records can contain personal details. They are stored only in `data/`, wh
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Hosting and hackathon setup — December 30, 2026
+
+A temporary public demo is running at https://fellow-payment-dreams-preventing.trycloudflare.com/ with the Twilio webhook at `/voice`. See [Library/hosting-and-twilio-setup-2026-12-30.md](Library/hosting-and-twilio-setup-2026-12-30.md) for its limitations, free Render deployment steps, the promo code request, and Twilio phone setup.
