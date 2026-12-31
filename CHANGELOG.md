@@ -21,3 +21,8 @@
 
 - Added a captioned 2:08 simulated-call demo video with scripts for replacing the simulated call with a real recording.
 - Recorded the replacement temporary host address.
+
+### 2026-12-30 — Vercel production deployment
+
+- Added the Vercel adapter for HTTP and WebSocket routes and deployed ClearLine to https://clearline-intake.vercel.app/, with the Twilio webhook at `/voice`.
+- Updated the README, hosting instructions, and submission draft with the stable address. Preserved the earlier Vercel configuration in Library/.
