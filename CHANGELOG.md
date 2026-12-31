@@ -26,3 +26,7 @@
 
 - Added the Vercel adapter for HTTP and WebSocket routes and deployed ClearLine to https://clearline-intake.vercel.app/, with the Twilio webhook at `/voice`.
 - Updated the README, hosting instructions, and submission draft with the stable address. Preserved the earlier Vercel configuration in Library/.
+
+## 2026-12-30
+
+- Added a demo video with narration in Audrey Evans's voice (`Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice.mp4`) and synchronized captions. The original video is unchanged.

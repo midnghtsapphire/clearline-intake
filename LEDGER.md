@@ -65,3 +65,12 @@
 ### Superseded (2026-12-30, Vercel deployment)
 
 - Earlier statements that ClearLine had no stable host, that Vercel was unavailable because of HTTP 402, and that the temporary tunnel was the current address are superseded by this entry.
+
+## 2026-12-30 - Add demo video narrated by Audrey Evans
+
+- Time: 2026-12-30 22:39 MT.
+- What: Added `Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice.mp4` and `Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice.srt`.
+- Why: Audrey Evans requested narration using her own voice on HeyGen.
+- How: Generated narration from the existing demo narration with Audrey Evans's HeyGen voice clone and combined it with the video using FFmpeg. Replaced only the staff update and closing narration, preserving the original video and burned-in captions. The simulated caller and ClearLine agent voices are unchanged. The original `Library/demo-video-2026-12-30/twilio-clearline-demo-draft.mp4` remains unchanged.
+- Verified: 128.43 seconds, under the contest limit of 3 minutes. Full video decoded successfully; checked audio and video streams and compared frames. No additional purchase or Git LFS was used.
+- Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice.mp4, Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice.srt, CHANGELOG.md, LEDGER.md.
