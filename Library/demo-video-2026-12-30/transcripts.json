@@ -1,0 +1,604 @@
+{
+  "twiml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Response>\n  <Connect action=\"https://localhost:18427/voice/complete\" method=\"POST\">\n    <ConversationRelay url=\"wss://localhost:18427/ws\" welcomeGreeting=\"Thanks for calling ClearLine, the intake line. I&apos;m an automated assistant, not a lawyer, and I can&apos;t give legal advice. I&apos;ll take a few details so a staff member can call you back. You can interrupt me at any time, say &quot;repeat&quot;, &quot;slow down&quot;, or &quot;person&quot; to reach staff. Para español, diga &quot;español&quot;. If this is an emergency, hang up and call 9 1 1. Are you safe to talk right now?\" welcomeGreetingInterruptible=\"any\" interruptible=\"any\" dtmfDetection=\"true\" language=\"en-US\" transcriptionLanguage=\"en-US\">\n      <Language code=\"es-US\" ttsLanguage=\"es-US\" transcriptionLanguage=\"es-US\" />\n    </ConversationRelay>\n  </Connect>\n</Response>",
+  "scenarios": {
+    "happy": [
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes, I can talk.",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thank you. What is your full name?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "My name is Maria Lopez",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "I heard Maria Lopez. Is that right? You can say yes, or spell your last name for me.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "No, it's L O P E Z",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thanks. I see you're calling from 7 1 9 5 5 5 0 1 9 9. Is that the best number to call you back?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "seven one nine, five five five, zero one four two",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "I have 7 1 9 5 5 5 0 1 4 2. Is that correct?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes that's right",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "What county in Colorado do you live in?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "El Paso County",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "What kind of help do you need? For example: housing, family, benefits, debt, work, immigration, or clearing a record.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Housing",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "In your own words, tell me briefly what is going on. Take your time.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "My landlord gave me an eviction notice and I have a court date next Friday.",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Is there a deadline or court date coming up? If not, just say no.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Court is next Friday",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Who is on the other side? For example a landlord, an employer, a company, or another person. If you'd rather not say, say skip.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "My landlord, Pine Street Apartments",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Do you need any accommodation for the call back, like a relay service, a specific language, or a certain time of day? If not, say no.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Please call me in the afternoon",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Let me read that back. Name: Maria Lopez. Phone: 7 1 9 5 5 5 0 1 4 2. County: El Paso. Type of help: housing. Deadline: Court is next Friday. Other party: landlord, Pine Street Apartments. Accommodation: Please call me in the afternoon. Is all of that correct? Say yes to send it to staff, or tell me what to change.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thank you. Your intake is saved. Your reference number is C L , 1 2 3 0 , 9 2 0 2. A staff member will review it and call you back. This is not legal advice. Goodbye.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "server",
+        "type": "end",
+        "handoffData": "{\"reason\":\"intake-complete\",\"reference\":\"CL-1230-9202\"}"
+      }
+    ],
+    "spanish": [
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Español",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "language",
+        "ttsLanguage": "es-US",
+        "transcriptionLanguage": "es-US"
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Gracias por llamar a ClearLine, la línea de admisión. Soy un asistente automatizado, no soy abogado y no puedo dar consejos legales. Tomaré algunos datos para que un miembro del personal le devuelva la llamada. Puede interrumpirme en cualquier momento, decir \"repita\", \"más despacio\", o \"persona\". Si es una emergencia, cuelgue y llame al 9 1 1. ¿Puede hablar con seguridad ahora?",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Sí",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Gracias. ¿Cuál es su nombre completo?",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Me llamo José Ramírez",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Escuché José Ramírez. ¿Es correcto? Puede decir sí, o deletrear su apellido.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Sí",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Gracias. Veo que llama desde el 7 1 9 5 5 5 0 1 9 9. ¿Es el mejor número para devolverle la llamada?",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Sí",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "¿En qué condado de Colorado vive?",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Denver",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "¿Qué tipo de ayuda necesita? Por ejemplo: vivienda, familia, beneficios, deudas, trabajo, inmigración o limpiar antecedentes.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Beneficios",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "En sus propias palabras, cuénteme brevemente qué está pasando. Tómese su tiempo.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Me cortaron los beneficios de comida.",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "¿Tiene una fecha límite o una cita en la corte pronto? Si no, diga no.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "No",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "¿Quién es la otra parte? Por ejemplo, un propietario, un empleador, una compañía u otra persona. Si prefiere no decirlo, diga omitir.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Omitir",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "¿Necesita alguna adaptación para la llamada, como un servicio de relevo, un idioma específico o cierta hora del día? Si no, diga no.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "No",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Permítame repetir los datos. Nombre: José Ramírez. Teléfono: 7 1 9 5 5 5 0 1 9 9. Condado: Denver. Tipo de ayuda: benefits. Fecha límite: ninguna. Otra parte: no indicada. Adaptación: ninguna. ¿Está todo correcto? Diga sí para enviarlo al personal, o dígame qué cambiar.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Sí",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Gracias. Su solicitud está guardada. Su número de referencia es C L , 1 2 3 0 , 2 8 0 3. Un miembro del personal la revisará y le devolverá la llamada. Esto no es consejo legal. Adiós.",
+        "last": true,
+        "lang": "es-US"
+      },
+      {
+        "from": "server",
+        "type": "end",
+        "handoffData": "{\"reason\":\"intake-complete\",\"reference\":\"CL-1230-2803\"}"
+      }
+    ],
+    "interrupt": [
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thank you. What is your full name?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "interrupt",
+        "utteranceUntilInterrupt": "What is your",
+        "durationUntilInterruptMs": 700
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Dana Whitfield",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "I heard Dana Whitfield. Is that right? You can say yes, or spell your last name for me.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Repeat",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "I heard Dana Whitfield. Is that right? You can say yes, or spell your last name for me.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Slow down",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Okay, I'll slow down. I heard Dana Whitfield. Is that right? You can say yes, or spell your last name for me.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thanks. I see you're calling from 7 1 9 5 5 5 0 1 9 9. Is that the best number to call you back?",
+        "last": true,
+        "lang": "en-US"
+      }
+    ],
+    "keypad": [
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thank you. What is your full name?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Sam Ortiz",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "I heard Sam Ortiz. Is that right? You can say yes, or spell your last name for me.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thanks. I see you're calling from 7 1 9 5 5 5 0 1 9 9. Is that the best number to call you back?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "No, use a different number",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Okay. What number should we use?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "7"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "1"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "9"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "5"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "5"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "5"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "0"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "1"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "8"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "8"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "#"
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "I have 7 1 9 5 5 5 0 1 8 8. Is that correct?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "What county in Colorado do you live in?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "dtmf",
+        "digit": "0"
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "What county in Colorado do you live in?",
+        "last": true,
+        "lang": "en-US"
+      }
+    ],
+    "safety": [
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "No, I'm not safe",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Your safety comes first. If you are in danger right now, please hang up and call 9 1 1. You can also call or text 9 8 8 for the Suicide and Crisis Lifeline. I won't ask you any more questions. When it's safe, you can call back any time. Take care.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "server",
+        "type": "end",
+        "handoffData": "{\"reason\":\"safety\",\"reference\":\"CL-1230-7806\"}"
+      }
+    ],
+    "person": [
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "Yes",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Thank you. What is your full name?",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "caller",
+        "type": "prompt",
+        "voicePrompt": "I'd like to talk to a person",
+        "last": true
+      },
+      {
+        "from": "server",
+        "type": "text",
+        "token": "Of course. I'll mark your intake so a staff member calls you back, and I'll pass along what you've told me so far. Goodbye.",
+        "last": true,
+        "lang": "en-US"
+      },
+      {
+        "from": "server",
+        "type": "end",
+        "handoffData": "{\"reason\":\"person-requested\",\"reference\":\"CL-1230-7407\"}"
+      }
+    ]
+  }
+}

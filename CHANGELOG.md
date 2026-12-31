@@ -16,3 +16,8 @@
 
 - Recorded a temporary public HTTPS/WSS demo and added the Twilio credit request and phone setup instructions.
 - Added free Render configuration and prepared Vercel hosting entry points; neither permanent host has been deployed.
+
+### 2026-12-30 — demo video and restarted temporary host
+
+- Added a captioned 2:08 simulated-call demo video with scripts for replacing the simulated call with a real recording.
+- Recorded the replacement temporary host address.

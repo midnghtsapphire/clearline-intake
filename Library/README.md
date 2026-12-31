@@ -11,3 +11,4 @@ Sources this project relies on.
 - Hosting, Twilio credit request, and phone setup, December 30, 2026, Library/hosting-and-twilio-setup-2026-12-30.md
 - Render, 2026, Deploy for Free, https://render.com/docs/free
 - Vercel, 2026, Serving WebSockets with Vercel Functions, https://vercel.com/docs/functions/websockets
+- Captioned simulated-call demo video draft, captions, and rendering scripts, December 30, 2026, Library/demo-video-2026-12-30/

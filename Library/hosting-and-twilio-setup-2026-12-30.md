@@ -93,3 +93,17 @@ Processing takes about three business days. No codes are fulfilled from December
 5. Call the number from a phone. Confirm the greeting, answer with fictional details, try Spanish and the keypad, and confirm the intake appears at `/staff`. If the call fails, check Twilio Console's error logs and the server logs.
 6. Record the demo with the caller's consent. The final YouTube video must be public and under 3 minutes, and should show a live call in the first 10 to 15 seconds.
 7. On Devpost, create a project from the earlier submission draft, add the live phone number, public repository, and YouTube link, choose **Track 1: The Voice AI Agent**, and submit by January 25, 2027, 6:00 PM MT.
+
+## Update: replacement temporary address — December 30, 2026, 10:06 PM MT
+
+The first temporary tunnel stopped with its hosting processes. ClearLine was restarted. **Use this address instead of the earlier tunnel address above:**
+
+- Browser demo: https://companion-dryer-drop-eventually.trycloudflare.com/
+- Twilio voice webhook: https://companion-dryer-drop-eventually.trycloudflare.com/voice (HTTP POST)
+- ConversationRelay WebSocket: wss://companion-dryer-drop-eventually.trycloudflare.com/ws
+
+The new HTTPS address, health endpoint, voice webhook, and a simulated secure WebSocket call were verified. This address is also temporary.
+
+## Demo video draft — December 30, 2026
+
+A 2-minute 8-second captioned simulated-call video is saved in [demo-video-2026-12-30](demo-video-2026-12-30/README.md). Replace the simulated segment with a real call before uploading to YouTube.

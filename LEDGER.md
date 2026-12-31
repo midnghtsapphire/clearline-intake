@@ -42,3 +42,9 @@
 ### Superseded — do not use (2026-12-30)
 
 - Earlier statement that no public WSS host existed is superseded only for the temporary tunnel above. A stable host and a live Twilio phone call are still pending.
+
+## 2026-12-30: Demo video and replacement temporary host
+
+- The first quick tunnel, fellow-payment-dreams-preventing.trycloudflare.com, stopped; do not use it.
+- Current temporary host: https://companion-dryer-drop-eventually.trycloudflare.com/ . Verified /health, POST /voice, and simulated WSS safety call.
+- Demo video: Library/demo-video-2026-12-30/twilio-clearline-demo-draft.mp4, 128.4 seconds, 1280x720, H.264 video, synthetic speech audio, burned-in and embedded captions. Uses fictional details. Replacement assembly was tested with a short recording. Not uploaded to YouTube.
