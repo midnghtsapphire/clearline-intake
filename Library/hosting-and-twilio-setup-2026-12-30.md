@@ -107,3 +107,16 @@ The new HTTPS address, health endpoint, voice webhook, and a simulated secure We
 ## Demo video draft — December 30, 2026
 
 A 2-minute 8-second captioned simulated-call video is saved in [demo-video-2026-12-30](demo-video-2026-12-30/README.md). Replace the simulated segment with a real call before uploading to YouTube.
+
+## Current stable host: Vercel — December 30, 2026
+
+**Use this address instead of the earlier temporary tunnel addresses.**
+
+- Live browser demo: https://clearline-intake.vercel.app/
+- Twilio voice webhook: https://clearline-intake.vercel.app/voice (HTTP POST)
+- ConversationRelay WebSocket: wss://clearline-intake.vercel.app/ws
+- Staff intake queue: https://clearline-intake.vercel.app/staff
+
+Vercel serves both the HTTP pages and the ConversationRelay and browser-demo WebSockets. Live checks passed for the voice webhook, English and Spanish simulated intake calls, the safety scenario, and the browser demo connection. The deployment uses rule-based intake. Its intake records are temporary demo data, and a Vercel invocation is limited to 300 seconds. A Twilio phone number is still needed for real calls.
+
+See [vercel-hosting-2026-12-30.md](vercel-hosting-2026-12-30.md) for details.

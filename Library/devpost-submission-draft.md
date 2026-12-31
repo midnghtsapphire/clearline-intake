@@ -125,3 +125,16 @@ If the live phone line is not ready, the browser demo at the app's home page run
 3. Host the server on a public HTTPS/WSS address and point the Twilio number's voice webhook to `/voice`.
 4. Place a real test call and record the demo video; upload it publicly to YouTube.
 5. Fill in the Devpost fields above, including the phone number, and submit before January 25, 2027, 6:00 PM MT.
+
+## Update to Try it out links: Vercel — December 30, 2026
+
+**Use this address instead of the earlier temporary tunnel addresses.**
+
+- Live browser demo: https://clearline-intake.vercel.app/
+- Twilio voice webhook: https://clearline-intake.vercel.app/voice (HTTP POST)
+- ConversationRelay WebSocket: wss://clearline-intake.vercel.app/ws
+- Staff intake queue: https://clearline-intake.vercel.app/staff
+
+Vercel serves both the HTTP pages and the ConversationRelay and browser-demo WebSockets. Live checks passed for the voice webhook, English and Spanish simulated intake calls, the safety scenario, and the browser demo connection. The deployment uses rule-based intake. Its intake records are temporary demo data, and a Vercel invocation is limited to 300 seconds. A Twilio phone number is still needed for real calls.
+
+Deployment details: [vercel-hosting-2026-12-30.md](vercel-hosting-2026-12-30.md). This is still a draft; nothing has been submitted on Devpost.

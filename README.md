@@ -108,3 +108,16 @@ MIT. See [LICENSE](LICENSE).
 A temporary public demo is running at https://fellow-payment-dreams-preventing.trycloudflare.com/ with the Twilio webhook at `/voice`. See [Library/hosting-and-twilio-setup-2026-12-30.md](Library/hosting-and-twilio-setup-2026-12-30.md) for its limitations, free Render deployment steps, the promo code request, and Twilio phone setup.
 
 Update, December 30, 2026: the earlier temporary tunnel stopped. The current temporary demo is https://companion-dryer-drop-eventually.trycloudflare.com/ ; its webhook is at the same address followed by /voice. See [the demo video draft](Library/demo-video-2026-12-30/README.md).
+
+## Current stable host: Vercel — December 30, 2026
+
+**Use this address instead of the earlier temporary tunnel addresses.**
+
+- Live browser demo: https://clearline-intake.vercel.app/
+- Twilio voice webhook: https://clearline-intake.vercel.app/voice (HTTP POST)
+- ConversationRelay WebSocket: wss://clearline-intake.vercel.app/ws
+- Staff intake queue: https://clearline-intake.vercel.app/staff
+
+Vercel serves both the HTTP pages and the ConversationRelay and browser-demo WebSockets. Live checks passed for the voice webhook, English and Spanish simulated intake calls, the safety scenario, and the browser demo connection. The deployment uses rule-based intake. Its intake records are temporary demo data, and a Vercel invocation is limited to 300 seconds. A Twilio phone number is still needed for real calls.
+
+See [Library/vercel-hosting-2026-12-30.md](Library/vercel-hosting-2026-12-30.md) for verification details and deployment configuration.

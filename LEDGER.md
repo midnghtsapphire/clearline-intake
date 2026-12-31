@@ -48,3 +48,20 @@
 - The first quick tunnel, fellow-payment-dreams-preventing.trycloudflare.com, stopped; do not use it.
 - Current temporary host: https://companion-dryer-drop-eventually.trycloudflare.com/ . Verified /health, POST /voice, and simulated WSS safety call.
 - Demo video: Library/demo-video-2026-12-30/twilio-clearline-demo-draft.mp4, 128.4 seconds, 1280x720, H.264 video, synthetic speech audio, burned-in and embedded captions. Uses fictional details. Replacement assembly was tested with a short recording. Not uploaded to YouTube.
+
+## 2026-12-30: Vercel production deployment
+
+- Vercel became available again. Deployed ClearLine to production in the existing `oaudrey-projects` team: https://clearline-intake.vercel.app/ . Webhook: https://clearline-intake.vercel.app/voice (HTTP POST).
+- Earlier root-server deployments built but timed out on dynamic requests. The working deployment uses `api/clearline.mjs` and rewrites in `vercel.json`. The previous `vercel.json` content is preserved in `Library/vercel-initial-config-2026-12-30.json`.
+- Verified at about 10:25 PM MT: browser demo, health check, GET and POST `/voice`, POST `/voice/complete`, staff queue, `/ws`, and `/demo-ws`. Simulated English and Spanish calls saved intakes, and the safety scenario stopped the intake. All 11 automated tests passed.
+- Added deployment details to Library/vercel-hosting-2026-12-30.md and updated README.md, the hosting guide, and Library/devpost-submission-draft.md.
+- The deployment runs in rule-based mode (`LLM_DISABLED=1`); no paid language model is called.
+- Intakes are stored in temporary `/tmp` storage. Separate function instances may not share records, and records can disappear when an instance stops or a new version is deployed. The staff queue is public unless `STAFF_KEY` is set. Use fictional details only.
+- The Vercel function limit is set to 300 seconds per invocation. The adapter also closes a WebSocket after five minutes without incoming data. Calls longer than the function limit, or persistent intake storage, would need a persistent Node host and durable storage.
+- No real Twilio phone call has been placed. A Twilio number with ConversationRelay is still required.
+- Nothing was purchased. No Twilio number or Devpost submission was changed or created.
+- This stable deployment replaces the temporary tunnels as the recommended host. If local fallback hosting is no longer needed, stop using those temporary addresses.
+
+### Superseded (2026-12-30, Vercel deployment)
+
+- Earlier statements that ClearLine had no stable host, that Vercel was unavailable because of HTTP 402, and that the temporary tunnel was the current address are superseded by this entry.

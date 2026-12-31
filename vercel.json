@@ -1,3 +1,43 @@
 {
-  "framework": "node"
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/demo",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/voice",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/voice/complete",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/staff",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/ws",
+      "destination": "/api/clearline"
+    },
+    {
+      "source": "/demo-ws",
+      "destination": "/api/clearline"
+    }
+  ],
+  "functions": {
+    "api/clearline.mjs": {
+      "includeFiles": "public/**",
+      "maxDuration": 300
+    }
+  }
 }
