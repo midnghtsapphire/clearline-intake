@@ -90,3 +90,11 @@
 - How: Used one HeyGen avatar video of her digital twin, driven only by her own two narration lines so the avatar does not lip-sync the caller or the ClearLine agent. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the call. Scaled the demo picture to the left so the picture-in-picture frame sits in a side margin. Added a music bed with impact hits at the section changes, and kept the previous call audio, narration and timing. Extended the ending so it holds for 3 seconds after the last word before the fade.
 - Verified: Full decode succeeded. The audio waveform matches the previous version (correlation about 0.97 overall and about 0.98 on the closing lines). Speech recognition of the closing lines recovered "Twilio handles the call. ClearLine handles the intake." The last word ends near 127.4 seconds, the picture stays up until the fade near 130.8 seconds, and the hold is about 3 seconds. Checked intro, call and ending frames.
 - Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v3.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 17:38 MT - Twilio ClearLine demo video v4
+
+- What: Added Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v4.mp4 (131.60 seconds, 1920x1080).
+- Why: Audrey Evans chose her original HeyGen look "Audrey with pastel hair podcasting" as the presenter.
+- How: Generated one HeyGen video of that original photo look, driven by the same presenter audio used for v3, in her voice clone. Rebuilt the v3 layout with that presenter and kept the v3 audio track unchanged.
+- Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition of the closing lines matched v3, ending near 127.6 seconds. The closing card "Thanks for watching" stays visible until about 130.8 seconds, then fades.
+- Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v4.mp4, CHANGELOG.md, LEDGER.md.
