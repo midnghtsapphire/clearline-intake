@@ -98,3 +98,11 @@
 - How: Generated one HeyGen video of that original photo look, driven by the same presenter audio used for v3, in her voice clone. Rebuilt the v3 layout with that presenter and kept the v3 audio track unchanged.
 - Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition of the closing lines matched v3, ending near 127.6 seconds. The closing card "Thanks for watching" stays visible until about 130.8 seconds, then fades.
 - Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v4.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 20:55 MT - Twilio ClearLine demo v5
+
+- What: Added Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v5.mp4 (118.48 seconds, 1920x1080).
+- Why: Audrey Evans approved the HeyGen look "Audrey podcasting - slim, healthy teeth" for the contest videos.
+- How: Generated one HeyGen video of that look on Avatar 6 Pro, driven by the same avatar audio as the previous version. Rebuilt the v4 layout with that presenter and kept the v4 call audio, then shortened each section join, with 40 ms audio crossfades and short dissolves. Captions and visuals were cut on the same timeline.
+- Verified: Full decode succeeded. Speech recognition recovered the call and the closing lines "Twilio handles the call" and "ClearLine handles the intake." The ending card, including "Thanks for watching", stays visible for more than 3 seconds before the fade.
+- Files: Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v5.mp4, CHANGELOG.md, LEDGER.md.

@@ -42,3 +42,7 @@
 ## 2026-12-31 (Twilio ClearLine demo video v4)
 
 - Added Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v4.mp4. It keeps the v3 call audio, narration, music and timing, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the call. The ending card "Thanks for watching" stays fully visible for about 3 seconds after the last spoken line, then fades. Earlier videos are unchanged.
+
+## 2026-12-31 (Twilio ClearLine demo v5)
+
+- Added Library/demo-video-2026-12-30/twilio-clearline-demo-draft-audrey-voice-v5.mp4. It shows Audrey Evans on camera with her HeyGen look "Audrey podcasting - slim, healthy teeth", full-frame for the intro and the ending and in a picture-in-picture frame during the demo. The call audio and narration stay as in the previous cut. Section joins are tightened to short gaps with 40 ms audio crossfades and short visual dissolves, and the captions and visuals follow the shorter timing. The ending card, including "Thanks for watching", stays fully visible for more than 3 seconds before the fade. Earlier videos are unchanged.
